@@ -1,7 +1,5 @@
  ### Team:- 14
-
-## Egg Painting machine
-
+Egg Painting machine
 |sl.no|Members|Roll.No|Email|
 |-|-|-|-|
 |1|Suryansh P.P|964|01fe22bee004@kletech.ac.in|
