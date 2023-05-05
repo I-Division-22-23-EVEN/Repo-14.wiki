@@ -1,7 +1,7 @@
-|   |    |    |    |    |    |    |
-|-- | -- | -- | -- | -- | -- | -- |
-|Serial No | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4|
 
+
+|Serial No | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4|
+|-- | -- | -- | -- | -- | -- |
 |1 | Sense the ball | infrared | Proximity | Ultrasonic | Photoelectric |
 |2 | Indicator | LED | LCD | Sound | Haptic motor |
 |3 | Hold the ball | Spring holder | Robotic armature | Clamp holder | Bottle cap holder |
