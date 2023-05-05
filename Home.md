@@ -1,6 +1,6 @@
  ### Team:- 14
 
-## Egg Painter machine
+## Egg Painting machine
 
 |sl.no|Members|Roll.No|Email|
 |-|-|-|-|
