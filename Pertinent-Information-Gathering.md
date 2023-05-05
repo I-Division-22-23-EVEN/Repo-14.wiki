@@ -1,0 +1,6 @@
+# Pertinent Information Gathering
+## Pertinent Information Gathering
+|Sl.No.|Name|Link|Description|
+|------:|:----:|:----:|:----:|
+|**1.** (i)|Mithila Shah|http://roboticpaint.com/christmas-ball-coating-machine|Christmas ball spray painting machine is available with multiple types construction including 5 axis to spray roll by roll or 3 axis unit to trace on conveyor automatic spraying. The choice depends on customer specific production requirements and available space for construction. Both solutions come with accurate control for high efficiency and high performance to meet up with your daily painting work| 
+|**1.** (ii)|Mithila Shah|http://roboticpaint.com/golf-ball-painting-machine|Golf ball painting machine is a programmable robotic device that come with light weight and simple structure design. Backend with precise servo pack and PLC, painting machine is very flexible motioner to perform smartly. Just with a simply controller, operator can program the painting machine to move accurately which can repeat 24*7 non stop. Just one time setup and no manual change required.| 
