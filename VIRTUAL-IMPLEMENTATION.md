@@ -1,4 +1,4 @@
-# 2D Designs of each part 
+# 2D Designs Of All Parts
 
 
 
